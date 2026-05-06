@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="fdf0afb9-eaf2-4517-93a3-0bcc1eee1d51" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/app/memory/session_manager.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/memory/session_manager.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/memory/vector_memory.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/memory/vector_memory.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/app" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3D4nKAmQc5feJWrJZJDMqZlNpfg" />
+  <component name="ProjectViewState">
+    <option name="foldersAlwaysOnTop" value="false" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.agent.executor": "Run",
+    "Python.app.executor": "Run",
+    "Python.app_complete.executor": "Run",
+    "Python.app_fixed.executor": "Run",
+    "Python.build_exe.executor": "Run",
+    "Python.chat.executor": "Run",
+    "Python.coordinator.executor": "Run",
+    "Python.document_tools.executor": "Run",
+    "Python.documents.executor": "Run",
+    "Python.health.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.memory.executor": "Run",
+    "Python.multi_agent.executor": "Run",
+    "Python.prompt.executor": "Run",
+    "Python.rag_engine.executor": "Run",
+    "Python.react_agent.executor": "Run",
+    "Python.redis_queue.executor": "Run",
+    "Python.research_agent.executor": "Run",
+    "Python.researcher.executor": "Run",
+    "Python.retriever.executor": "Run",
+    "Python.test.executor": "Run",
+    "Python.tools.executor": "Run",
+    "Python.travel_agent.executor": "Run",
+    "Python.web_search.executor": "Run",
+    "Python.worker.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/Administrator/Desktop/agent/hello-agent （langchain）",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Administrator\Desktop\agent\hello-agent （langchain）\app" />
+      <recent name="C:\Users\Administrator\Desktop\agent\hello-agent （langchain）\memory" />
+      <recent name="D:\hello-agent\rag" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-2653e85de345-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.31033.139" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="fdf0afb9-eaf2-4517-93a3-0bcc1eee1d51" name="更改" comment="" />
+      <created>1777550143627</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777550143627</updated>
+    </task>
+    <servers />
+  </component>
+</project>

@@ -1,2 +1,8 @@
-# -LangChain-
-技术栈：FastAPI、LangChain、Ollama、ChromaDB、Celery、RabbitMQ、Redis； 项目背景：独立开发了一个面向私密文档场景的企业级问答系统，实现私有化部署、多格式文档解析、智能问答三大核心能力，可处理100页以内PDF，问答准确率达85%以上，支持4个智能体协作完成复杂推理任务。
+# AI 多智能体助手系统
+- 本地大模型
+- ReAct 思考
+- RAG 知识库
+- 联网搜索
+- 多智能体调度
+- Web 界面
+- EXE 一键启动
